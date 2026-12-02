@@ -78,15 +78,9 @@ jobs:
     environment: live-test
 
     steps:
-      - name: Checkout
-        id: checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
       - name: Test Local Action
         id: test-action
-        uses: ./ # zizmor: ignore[self-repository] Testing local action within a protected environment is intentional
+        uses: $/
         with:
           service-account: ${{ secrets.TEST_SERVICE_ACCOUNT_ID }}
 
