@@ -47,16 +47,16 @@
     "@jest/globals": "^30.5.2",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.3",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-import-x": "^4.18.1",
-    "eslint-plugin-jest": "^29.17.1",
-    "globals": "^17.14.0",
+    "eslint-plugin-jest": "^29.17.2",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "make-coverage-badge": "^1.2.0",
     "markdownlint-cli": "^0.50.1",
-    "nock": "^15.0.5",
-    "prettier": "^3.10.1",
-    "rollup": "^4.68.8"
+    "nock": "^15.0.7",
+    "prettier": "^3.10.2",
+    "rollup": "^4.69.3"
   },
   "packageManager": "pnpm@12.6.0+sha512.3ef68f951cb111ac204b4a5a16f0b2ddf0da56a96e0413e81d855d9f0b55ef926714709028e1cd00c405c2c5fb7b9e8ec4dc46777c805d0373c2f2ff00fd20ec"
 }
