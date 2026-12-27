@@ -9,6 +9,7 @@ updates:
     groups:
       actions:
         update-types:
+          - major
           - minor
           - patch
 
@@ -27,5 +28,6 @@ updates:
       npm-production:
         dependency-type: production
         update-types:
+          - major
           - minor
           - patch
